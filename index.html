@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRIME | Electrical Panels & Industrial Switchgears - Surat</title>
+  <style>
+    :root {
+      --navy: #1f2d3a;
+      --navy-dark: #15202b;
+      --orange: #ee643d;
+      --orange-hover: #d8522d;
+      --yellow: #facc15;
+      --bg: #f4f6f8;
+      --white: #ffffff;
+      --text: #222930;
+      --muted: #5a6774;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--orange);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .logo-badge {
+      width: 48px;
+      height: 48px;
+      background: var(--navy);
+      border: 3px solid var(--orange);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .logo-text strong {
+      font-size: 1.65rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+    }
+
+    .logo-text span {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--orange);
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+    }
+
+    .btn-call {
+      background: var(--orange);
+      color: var(--white) !important;
+      padding: 0.55rem 1.15rem;
+      border-radius: 6px;
+      font-weight: 700;
+      transition: background 0.2s, transform 0.15s;
+    }
+
+    .btn-call:hover {
+      background: var(--orange-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+      padding: 5rem 1.5rem;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -80px;
+      width: 260px;
+      height: 100%;
+      background: var(--orange);
+      opacity: 0.12;
+      transform: skewX(-18deg);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      text-align: center;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.25rem);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 span {
+      color: var(--yellow);
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #d8e1ea;
+      margin-bottom: 2rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-primary,
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: all 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--white);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* Section Defaults */
+    section {
+      padding: 4.5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3rem;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    .accent-bar {
+      width: 68px;
+      height: 4px;
+      background: var(--orange);
+      margin: 0 auto 1rem;
+      border-radius: 2px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Products & Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--orange);
+      border-radius: 10px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(31, 45, 58, 0.1);
+    }
+
+    .check-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--orange);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.1rem;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* Why Choose Us Strip */
+    .highlights {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .highlight-item strong {
+      display: block;
+      font-size: 1.15rem;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .highlight-item span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Contact Section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .contact-card,
+    .form-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    }
+
+    .contact-card {
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+    }
+
+    .contact-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--orange);
+      padding-left: 0.75rem;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      margin-bottom: 1.35rem;
+    }
+
+    .info-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: rgba(238, 100, 61, 0.2);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .info-row small {
+      display: block;
+      color: #a9b8c7;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .info-row a,
+    .info-row p {
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.02rem;
+    }
+
+    .info-row a:hover {
+      color: var(--yellow);
+    }
+
+    .form-card h3 {
+      color: var(--navy);
+      font-size: 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--orange);
+    }
+
+    .form-status {
+      margin-top: 0.75rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #15803d;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.75rem 1.5rem;
+      border-top: 4px solid var(--orange);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    @media (max-width: 680px) {
+      nav {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .hero {
+        padding: 3.5rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="logo-badge" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="#facc15" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <strong>PRIME</strong>
+          <span>Electrical Panels & Switchgears</span>
+        </div>
+      </a>
+      <nav>
+        <a href="#services">Products & Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+919913447187" class="btn-call">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-pill">Trusted Industrial Solutions in Surat</div>
+      <h1>Reliable <span>Electrical Panels</span> & Switchgear Engineering</h1>
+      <p>Custom fabrication, supply, repairing, and AMC services for PCC, MCC, APFC, VFD/PLC automation panels, and industrial switchgears.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Request a Quote</a>
+        <a href="#services" class="btn-outline">Explore Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products & Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Products & Services</h2>
+        <div class="accent-bar"></div>
+        <p>Engineered for safety, efficiency, and long-term industrial performance across factories, commercial complexes, and plants.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>PCC & MCC Control Panels</h3>
+          <p>Power Control Centers and Motor Control Centers built for high-capacity power distribution and motor management.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>APFC (Automatic Power Factor) Panels</h3>
+          <p>Reduce electricity penalties and improve energy efficiency with automated capacitor bank switching.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>Star-Delta & DOL Starter Panels</h3>
+          <p>Robust motor starter panels designed for safe starting and overload protection of industrial motors.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>VFD & PLC Automation Panels</h3>
+          <p>Precision speed control and process automation solutions tailored to modern industrial workflows.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>Distribution Boards (DB) & Feeder Pillars</h3>
+          <p>Weather-resistant feeder pillars and safe distribution boards for indoor and outdoor power routing.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>Busbar Chambers & Changeover Panels</h3>
+          <p>Heavy-duty copper/aluminum busbar chambers and seamless manual or automatic source changeover panels.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>Industrial Switchgears & Spares</h3>
+          <p>Authentic switchgear components, breakers, contactors, relays, and replacement spares ready to supply.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="check-icon">✓</div>
+          <h3>Panel Repairing, AMC & Custom Fabrication</h3>
+          <p>Fast on-site troubleshooting, Annual Maintenance Contracts, and custom-sized panel fabrication.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="why-us" class="highlights">
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="highlight-item">
+          <strong>Custom Built</strong>
+          <span>Panels fabricated to your exact load & layout requirements.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Quality Switchgears</strong>
+          <span>Reliable components and neat wiring for easy maintenance.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Prompt Service & AMC</strong>
+          <span>Quick repairing support to minimize industrial downtime.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>Local Support in Surat</strong>
+          <span>Conveniently located at Pramukh Park, Surat.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get in Touch</h2>
+        <div class="accent-bar"></div>
+        <p>Reach out for pricing, technical consultation, custom panel requirements, or repairing support.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details -->
+        <div class="contact-card">
+          <h3>Contact Information</h3>
+
+          <div class="info-row">
+            <div class="info-icon">📞</div>
+            <div>
+              <small>Phone</small>
+              <a href="tel:+919913447187">9913447187</a> /
+              <a href="tel:+919265607081">9265607081</a>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-icon">✉️</div>
+            <div>
+              <small>Email</small>
+              <a href="mailto:rammanohar3399@gmail.com">rammanohar3399@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div>
+              <small>Address</small>
+              <p>Shop No. 1, Sainath Complex, Pramukh Park, Surat.</p>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem;">
+            <a href="https://wa.me/919913447187?text=Hello%20PRIME%2C%20I%20would%20like%20to%20inquire%20about%20electrical%20panels." target="_blank" rel="noopener" class="btn-primary" style="width: 100%; justify-content: center;">
+              Message on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Inquiry Form -->
+        <div class="form-card">
+          <h3>Send an Inquiry</h3>
+          <form id="inquiryForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="Enter your mobile number" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Product / Service Required</label>
+              <select id="service">
+                <option value="PCC & MCC Control Panels">PCC & MCC Control Panels</option>
+                <option value="APFC Panel">APFC (Automatic Power Factor) Panel</option>
+                <option value="Star-Delta & DOL Starter Panel">Star-Delta & DOL Starter Panel</option>
+                <option value="VFD & PLC Automation Panel">VFD & PLC Automation Panel</option>
+                <option value="DB & Feeder Pillars">Distribution Boards (DB) & Feeder Pillars</option>
+                <option value="Busbar Chambers & Changeover Panels">Busbar Chambers & Changeover Panels</option>
+                <option value="Industrial Switchgears & Spares">Industrial Switchgears & Spares</option>
+                <option value="Panel Repairing, AMC & Custom Fabrication">Panel Repairing, AMC & Custom Fabrication</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Requirement Details</label>
+              <textarea id="message" rows="3" placeholder="Tell us about your capacity, quantity, or issue..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+              Send via Email
+            </button>
+            <div id="formStatus" class="form-status">Opening your email app with the inquiry details...</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> <strong>PRIME</strong> — Electrical Panels & Industrial Switchgears, Surat. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent(`Inquiry: ${service} - ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nPhone: ${phone}\nRequirement: ${service}\n\nDetails:\n${message || 'Please contact me regarding this requirement.'}`
+      );
+
+      document.getElementById('formStatus').style.display = 'block';
+      window.location.href = `mailto:rammanohar3399@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
